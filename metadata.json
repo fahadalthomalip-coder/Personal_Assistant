@@ -1,0 +1,6 @@
+{
+  "name": "قريباً",
+  "description": "صفحة قريباً بتصميم بسيط وأنيق بخلفية سوداء",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
